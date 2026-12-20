@@ -1,0 +1,20 @@
+Starting rows: 1025
+1. No unknown columns. Every column in your CSV is used (including extra columns: ['NumMajorVessels', 'Thalassemia']).
+2. Converted 'Age' to numeric (0 bad values became NaN).
+2. Converted 'RestingBP' to numeric (0 bad values became NaN).
+2. Converted 'Cholesterol' to numeric (0 bad values became NaN).
+2. Converted 'FastingBS' to numeric (0 bad values became NaN).
+2. Converted 'MaxHR' to numeric (0 bad values became NaN).
+2. Converted 'Oldpeak' to numeric (0 bad values became NaN).
+2. Converted 'NumMajorVessels' to numeric (0 bad values became NaN).
+3. Converted code columns to categories: ['Sex', 'ChestPainType', 'RestingECG', 'ExerciseAngina', 'ST_Slope', 'Thalassemia']
+4. Dropped 0 rows with missing target. Target is now 0/1.
+5. Replaced 0 impossible zero values in 'RestingBP' with NaN (missing).
+5. Replaced 0 impossible zero values in 'Cholesterol' with NaN (missing).
+6. NumMajorVessels: 18 values above 3 (placeholder code 4) set to NaN. Column is KEPT as a numeric feature.
+6. Thalassemia: 7 rows with code 0 (not a valid category) set to 'Missing'.
+7. Removed 721 duplicate rows. (Duplicates are removed so the same patient cannot appear in both train and test sets.)
+8. No missing cholesterol, so no 'Cholesterol_Missing' column was needed.
+9. Negative 'Oldpeak' values (if any) are kept; they are not clearly wrong.
+10. Remaining missing numbers are filled with the MEDIAN inside the model pipeline.
+Final rows: 304   Final columns: 14

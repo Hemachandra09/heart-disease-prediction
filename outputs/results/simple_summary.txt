@@ -1,0 +1,6 @@
+Best model: Logistic Regression
+Test patients: 61 | with HeartDisease = 1: 33
+Correctly found 28 of 33 such patients (recall = 0.85).
+Missed 5 of them (false negatives) - the most serious mistake.
+Wrongly flagged 6 patients who have HeartDisease = 0 (false positives).
+Overall accuracy = 0.82.

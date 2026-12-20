@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1,Roc_auc
+Logistic Regression,0.852,0.852,0.888,0.865,0.924
+AdaBoost,0.815,0.829,0.834,0.83,0.901
+Gradient Boosting,0.811,0.822,0.834,0.828,0.894
+Gradient Boosting (tuned),0.831,0.837,0.864,0.849,0.905

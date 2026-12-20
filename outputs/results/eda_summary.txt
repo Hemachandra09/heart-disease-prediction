@@ -1,0 +1,49 @@
+EDA SUMMARY (calculated from your data)
+=============================================
+Rows used: 304
+Share of rows with HeartDisease = 1: 54.3%
+
+Share with HeartDisease = 1 by Sex code (%) :
+Sex
+0    74.5
+1    44.7
+
+Share with HeartDisease = 1 by ChestPainType code (%) :
+ChestPainType
+0    27.6
+1    82.0
+2    79.1
+3    69.6
+
+Share with HeartDisease = 1 by ExerciseAngina code (%) :
+ExerciseAngina
+0    69.6
+1    23.0
+
+Share with HeartDisease = 1 by ST_Slope code (%) :
+ST_Slope
+0    42.9
+1    35.2
+2    75.2
+
+Share with HeartDisease = 1 by Thalassemia code (%) :
+Thalassemia
+1          33.3
+2          78.3
+3          23.7
+Missing    50.0
+
+Average values for HeartDisease = 0 and = 1:
+                Age  RestingBP  Cholesterol   MaxHR  Oldpeak  NumMajorVessels
+HeartDisease                                                                 
+0             56.50     134.40       251.73  139.08     1.59             1.14
+1             52.62     129.07       242.67  158.38     0.59             0.27
+
+Correlation of numeric columns with HeartDisease:
+NumMajorVessels   -0.46
+Oldpeak           -0.43
+Age               -0.21
+RestingBP         -0.15
+Cholesterol       -0.09
+FastingBS         -0.04
+MaxHR              0.42
